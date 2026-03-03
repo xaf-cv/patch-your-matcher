@@ -4,7 +4,7 @@
 [![PyPI - Python Version](https://img.shields.io/badge/python-3.10-blue)]()
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
-### [Project page](https://xaf-cv.github.io/pym/) | [Paper](#)
+### [Project page](https://xaf-cv.github.io/pym/) | [Paper](https://openaccess.thecvf.com/content/WACV2026/papers/Frolov_Patch_Your_Matcher_Correspondence-Aware_Image-to-Image_Translation_Unlocks_Cross-Modal_Matching_via_WACV_2026_paper.pdf)
 
 > Patch Your Matcher: Correspondence-Aware Image-to-Image Translation Unlocks Cross-Modal Matching via Single-Modality
 > Priors
@@ -139,9 +139,10 @@ Stay tuned for the complete training and evaluation code!
 @InProceedings{pym_2026,
     author    = {Frolov, Anton and Rodehorst, Volker},
     title     = {Patch Your Matcher: Correspondence-Aware Image-to-Image Translation Unlocks Cross-Modal Matching via Single-Modality Priors},
-    booktitle = {Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
     month     = {March},
     year      = {2026},
+    pages     = {7913-7924}
 }
 ```
 
